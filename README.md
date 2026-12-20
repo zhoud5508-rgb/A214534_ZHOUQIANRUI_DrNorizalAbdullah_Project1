@@ -40,3 +40,17 @@ The Project 1 baseline keeps its sample transactions in ViewModel state. It does
 - [Project 1 VSR video on YouTube](https://youtu.be/8gamULHFzls)
 - [VSR link document](docs/Project1-VSR-Link.docx)
 
+## Project 2 · Cheng Bookkeeping
+
+Project 2 extends Cheng Bookkeeping with persistent local records, cloud integration, live API data, and camera-based receipt input.
+
+![Project 2 Cheng Bookkeeping screenshot](docs/assets/project2-showcase.png)
+
+**Problem statement:** Personal finance records can be less useful when they are hard to maintain or disconnected from timely information. Project 2 brings local storage, cloud data, live services, and camera input together in one bookkeeping app.
+
+**Video:** [Watch the Project 2 video-stimulated recall](https://youtu.be/tnH4hhhPWnQ)
+
+**Source:** [View Project 2 on GitHub](https://github.com/zhoud5508-rgb/A214534_ZHOUQIANRUI_DrNorizalAbdullah_Project2)
+
+**Lessons learned:** While building Project 2, I encountered code errors, version incompatibilities, and failures when trying to run the app. The hardest part was knowing which file or layer to change; tracing a feature from the Compose screen through the ViewModel to the data layer is a skill I am still improving. I learned to check Gradle, SDK, and library versions together and investigate one error at a time.
+
